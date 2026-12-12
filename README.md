@@ -16,6 +16,22 @@
 
 公开仓库用于展示系统能力、界面与技术方案；完整工程实现位于私有研发仓库。
 
+## 安全研究成果 · Security Research
+
+**公开 CVE · Published CVEs**
+
+| 项目 / Project | 影响 / Impact | 公开致谢 / Credit | 修复版本 / Fixed in |
+| --- | --- | --- | --- |
+| Fastify | `handlerTimeout` 超时引发拒绝服务 / Denial of service on request timeout | [CVE-2026-147697](https://github.com/fastify/fastify/security/advisories/GHSA-fqjj-x8w6-f5vq) · nullinject (Reporter) | 5.12.9 |
+| Trigger.dev | 授权检查不当导致环境 API 密钥泄露 / Environment API key exposure due to improper authorization | [CVE-2026-141599](https://www.vulncheck.com/advisories/trigger-dev-4.5.1-before-4.8.10-api-key-disclosure-via-run-debug-endpoint) · nullinject (Finder) | 4.8.10 |
+
+**上游已确认并修复 · Confirmed and fixed upstream**
+
+rusqlite 0.44.0 · 公开报告人 / Reported by [nullinject](https://github.com/nullinject)
+
+- [#1969](https://github.com/rusqlite/rusqlite/issues/1969) · 虚拟表接口可能构造无效的 UTF-8 字符串 / Invalid UTF-8 in the virtual table API · [修复 / Fix](https://github.com/rusqlite/rusqlite/pull/1971)
+- [#1970](https://github.com/rusqlite/rusqlite/issues/1970) · `trace_v2` 在内存不足时可能解引用空指针 / Null pointer dereference in `trace_v2` under memory pressure · [修复 / Fix](https://github.com/rusqlite/rusqlite/pull/1972)
+
 ## 研究与工具
 
 | 项目 | 关注的问题 | 从这里开始 |
